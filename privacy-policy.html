@@ -105,7 +105,7 @@
   </header>
 
   <div class="content-wrapper">
-    <span class="updated-badge">Ultimo aggiornamento: Giugno 2026</span>
+    <span class="updated-badge">Ultimo aggiornamento: Dicembre 2026</span>
 
     <p>L'utilizzo dell'app MindBloom è regolato anche dai <a href="https://qmkqgns7pm-wq.github.io/mindbloom/terms.html">Termini e Condizioni d'Uso</a>. Ti invitiamo a leggerli insieme a questa informativa.</p>
 
@@ -127,14 +127,13 @@
     <p>Tutti i contenuti che inserisci — libri, note, citazioni, valutazioni, impostazioni e progressi di lettura — sono archiviati <strong>esclusivamente sul tuo dispositivo</strong>. Questi dati non vengono mai inviati a noi né a terzi. Disinstallando l'app, questi dati vengono eliminati definitivamente (a meno che tu non abbia creato un backup, vedi punto 5).</p>
 
     <h2>3. Ricerca libri e servizi esterni</h2>
-    <p>Quando utilizzi la funzione di ricerca per aggiungere un libro (per titolo, autore o ISBN), MindBloom invia il termine di ricerca ai seguenti servizi per recuperare informazioni sul libro (copertina, autore, descrizione, editore):</p>
+    <p>Quando cerchi un libro o apri la scheda di un libro, MindBloom si collega <strong>direttamente dal tuo dispositivo</strong> a questi servizi:</p>
     <ul>
-      <li><strong>Google Books API</strong></li>
-      <li><strong>Open Library</strong></li>
+      <li><strong>Open Library</strong> (servizio dell'Internet Archive)</li>
+      <li><strong>Apple</strong> (servizio di ricerca di Apple Books)</li>
     </ul>
-    <p>Per velocizzare le ricerche e ridurre il carico su questi servizi, i risultati delle ricerche più comuni possono essere temporaneamente salvati in una cache su un nostro server <strong>Supabase</strong> (infrastruttura ospitata nell'Unione Europea, Irlanda), per un massimo di 30 giorni.</p>
-    <p>Queste ricerche contengono solo il testo digitato (es. il titolo del libro) e non sono in alcun modo collegate alla tua identità: non inviamo nome, email, identificativi del dispositivo o altri dati personali insieme alla ricerca.</p>
-
+    <p>L'app invia solo ciò che serve per trovare il libro: il testo che cerchi (titolo, autore o ISBN) oppure il codice dell'edizione. Non invia nome, email, identificativi del dispositivo o altri dati personali. Come per qualsiasi connessione a internet, questi servizi ricevono l'indirizzo IP del dispositivo e trattano le richieste secondo le proprie informative privacy.</p>
+    <p>Sul dispositivo vengono salvati solo i dati del libro che scegli: titolo, autore, ISBN, numero di pagine, genere, il codice dell'edizione e, se disponibile, una breve descrizione. Le copertine e le descrizioni fornite da Apple vengono <strong>mostrate online e non salvate</strong>, accanto a un collegamento ad Apple Books.</p>
     <h2>4. Permessi del dispositivo</h2>
     <p>L'app può richiedere i seguenti permessi, solo per le funzionalità correlate:</p>
     <ul>
@@ -145,13 +144,13 @@
     <p>Puoi revocare questi permessi in qualsiasi momento dalle Impostazioni di iOS, senza che ciò impedisca l'uso delle funzionalità principali dell'app.</p>
 
     <h2>5. Backup dei dati</h2>
-    <p>MindBloom permette di esportare un backup della tua libreria in un file che resta sotto il tuo controllo (es. salvato nei tuoi file locali o iCloud Drive, a tua scelta). Non disponiamo di copie dei tuoi backup sui nostri server.</p>
+    <p>MindBloom permette di esportare un backup della tua libreria in un file che resta sotto il tuo controllo (es. salvato nei tuoi file locali o iCloud Drive, a tua scelta). L'app crea inoltre backup automatici e una copia delle copertine in una cartella <strong>MindBloom</strong> visibile nell'app File del dispositivo. Non disponiamo di copie dei tuoi backup sui nostri server.</p>
 
     <h2>6. Servizi di terze parti</h2>
-    <p>MindBloom non utilizza strumenti di analisi, pubblicità o tracciamento del comportamento dell'utente. I soli servizi esterni contattati sono quelli elencati al punto 3, esclusivamente per fornire risultati di ricerca libri.</p>
+    <p>MindBloom non utilizza strumenti di analisi, pubblicità o tracciamento del comportamento dell'utente. I soli servizi esterni contattati sono Open Library e Apple, come descritto al punto 3.</p>
 
     <h2>7. Sicurezza</h2>
-    <p>Le comunicazioni con i servizi esterni avvengono tramite connessioni cifrate (HTTPS). Poiché non raccogliamo dati personali né account utente, il rischio per la tua privacy è minimo anche in caso di problemi di sicurezza lato server.</p>
+    <p>Le comunicazioni con i servizi esterni avvengono tramite connessioni cifrate (HTTPS). MindBloom non ha server propri e non crea account: i contenuti della tua libreria restano sul dispositivo.</p>
 
     <h2>8. Diritti dell'utente</h2>
     <p>In conformità al GDPR e normative simili, puoi in qualsiasi momento: revocare i permessi iOS concessi all'app, eliminare tutti i tuoi dati disinstallando l'app, ed esportare i tuoi dati tramite la funzione di backup prima di farlo.</p>
